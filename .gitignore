@@ -1,0 +1,28 @@
+# Node
+node_modules/
+**/node_modules/
+dist/
+build/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Env / secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Local data / database
+*.db
+*.sqlite
+*.sqlite3
+data/
+uploads/
+
+# System
+.DS_Store
+Thumbs.db
